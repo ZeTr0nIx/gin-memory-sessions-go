@@ -3,7 +3,7 @@ module github.com/zetr0nix/gin-memory-sessions-go
 go 1.27.0
 
 require (
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-gonic/gin v1.13.0
 	github.com/stretchr/testify v1.12.1
 )
 
